@@ -1,1 +1,11 @@
-__init__
+runtime.json
+node_modules/
+runtime/
+tools/node/
+tools/ffmpeg/
+tools/python/
+work/
+.backup/
+__pycache__/
+*.pyc
+*.tmp

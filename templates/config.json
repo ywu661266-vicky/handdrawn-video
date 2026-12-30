@@ -1,0 +1,17 @@
+{
+  "W": 1920,
+  "H": 1080,
+  "theme": "chalkboard",
+  "accent": "#F7D56E",
+  "voice": true,
+  "voiceName": "zh-CN-XiaoxiaoNeural",
+  "voiceRate": "+8%",
+  "bgm": "owies-ukulele.mp3",
+  "bgmLufs": -26,
+  "sfx": false,
+  "captions": true,
+  "pace": 1.2,
+  "transition": "canvas",
+  "gap": [240, 220],
+  "outro": 3.6
+}
